@@ -1,6 +1,6 @@
 # Twangly Privacy Policy
 
-Effective date: December 3, 2026
+Effective date: December 5, 2026
 
 Twangly is published by Eric Wallengren and Harry Higgs. This policy describes
 how the Twangly mobile application handles information when you use it.
@@ -19,6 +19,12 @@ copies the selected content into its local app storage for Practice or
 Recorder. Twangly stores recordings, project files, track and file names,
 waveform and artwork data, and exported mixes on your device. You choose when
 to export or share these files.
+
+Music Library (iOS). If you choose Music Library, iOS asks for permission to
+show eligible downloaded songs. Twangly filters out cloud-only and DRM-
+protected items and copies only the song you select into local app storage.
+Music Library access is optional; you can still import audio with Files. The
+selected song is not uploaded to the authors.
 
 Settings and learning progress. Twangly saves app preferences such as
 interface mode, audio and mixer settings, custom tunings and rhythms, effects
@@ -48,8 +54,10 @@ Microphone permission is requested when you start a feature that needs audio.
 You can deny or revoke it in your device's system settings; microphone-based
 features will then be unavailable until permission is granted.
 
-For imports, Twangly uses the system file picker and accesses files you select.
-You can choose whether to export or share a file.
+On iOS, Music Library permission is requested when you first choose that
+source. You can deny or revoke it in system settings; Files import remains
+available. For other imports, Twangly uses the system file picker and accesses
+files you select. You can choose whether to export or share a file.
 
 ## Storage, retention, and deletion
 
